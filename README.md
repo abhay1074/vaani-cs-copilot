@@ -2,6 +2,8 @@
 
 A working demo of how a Customer Success Associate at a voice AI company could run weekly check-ins on live accounts.
 
+**Live site:** https://vaani-cs-copilot.vercel.app
+
 **Honesty note.** Every account, number and quote is made-up sample data. This is a personal project. It is not an official Vaani product and does not connect to Vaani's systems.
 
 **What works today**
