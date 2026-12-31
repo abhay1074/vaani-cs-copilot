@@ -3,6 +3,9 @@ import { Card } from "@/components/ui";
 
 export const metadata: Metadata = { title: "About" };
 
+// Paste the Google Drive link here. While it is empty, the page shows no video link.
+const AGENT_VIDEO_URL: string = "";
+
 const linkClass = "font-medium text-accent underline";
 
 export default function AboutPage() {
@@ -26,12 +29,25 @@ export default function AboutPage() {
       <Card className="mt-8">
         <h2 className="font-semibold">What is real and what is not</h2>
         <p className="mt-2">
-          I haven&apos;t built a voice agent on Vaani&apos;s platform yet. At Infralyte I worked on TRVoice (transcribing
-          Arabic radio-channel audio with Whisper and separating speakers with pyannote).
+          I built a small weekly check-in agent on Vaani&apos;s platform, as a test. It talks to a made-up customer,
+          asks one question about their week and listens. It is separate from this site.
+          {AGENT_VIDEO_URL && (
+            <>
+              {" "}
+              <a href={AGENT_VIDEO_URL} className={linkClass}>
+                Watch the recording
+              </a>
+              .
+            </>
+          )}
         </p>
         <p className="mt-2">
-          Every account, number and quote on this site is made up. It is a personal project, not an official Vaani
-          product, and it does not connect to Vaani&apos;s systems.
+          Before that, at Infralyte I worked on TRVoice (transcribing Arabic radio-channel audio with Whisper and
+          separating speakers with pyannote).
+        </p>
+        <p className="mt-2">
+          Every account, number and quote on this site is made up. The site is a personal project, not an official
+          Vaani product, and it does not connect to Vaani&apos;s systems.
         </p>
       </Card>
 
