@@ -1,0 +1,14 @@
+node_modules/
+.next/
+/data/
+*.db
+*.db-*
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+.claude/
+playwright-report/
+# Private build brief, kept out of the shared repo
+SPEC.md
