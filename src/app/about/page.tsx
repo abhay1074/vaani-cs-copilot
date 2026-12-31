@@ -25,7 +25,6 @@ export default function AboutPage() {
 
       <Card className="mt-8">
         <h2 className="font-semibold">What is real and what is not</h2>
-        {/* Abhay to confirm the TRVoice wording before this goes public. */}
         <p className="mt-2">
           I haven&apos;t built a voice agent on Vaani&apos;s platform yet. At Infralyte I worked on TRVoice (transcribing
           Arabic radio-channel audio with Whisper and separating speakers with pyannote).
